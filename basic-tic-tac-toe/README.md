@@ -59,10 +59,11 @@ Board positions:
 
 ```text
 Tic-Tac-Toe-Python/
-├── main.py              # Menu, user interaction, and game flow
-├── game_logic.py        # Board operations and game rules
-├── test_game_logic.py   # Unit tests
-└── README.md            # Project documentation
+├── main.py                 # Menu, user interaction, and game flow
+├── game_logic.py           # Board operations and game rules
+├── tests/
+│   └──test_game_logic.py   # Unit tests
+└── README.md               # Project documentation
 ```
 
 ## Python concepts demonstrated

@@ -1,0 +1,27 @@
+Example start-up and menu (the computer's move is random):
+
+================================
+       TIC-TAC-TOE GAME
+================================
+1. Two-player game
+2. Play against the computer
+3. View scoreboard
+4. Exit
+Select an option (1-4): 1
+
+Game started! Enter the number of an empty cell.
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+
+Player 1, choose a cell (1-9): 1
+
+ X | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+

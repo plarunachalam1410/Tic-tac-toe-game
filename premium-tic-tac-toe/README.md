@@ -44,12 +44,13 @@ python -m unittest discover -s tests -v
 
 ```text
 Tic-Tac-Toe-Arena/
-├── main.py                 # Tkinter graphical interface and match flow
+├── main.py                  # Tkinter graphical interface and match flow
 ├── game_logic.py            # Rules, win detection, and computer AI
 ├── stats_store.py           # JSON statistics persistence
 ├── tests/
 │   └── test_game_logic.py   # Automated tests for game rules and AI
-├── data/                    # Created automatically for saved statistics
+├── data/
+│   └──stats.json            # Created automatically for saved statistics
 └── README.md
 ```
 
